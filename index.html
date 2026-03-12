@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equipo de Fútbol - MVC</title>
+</head>
+
+<body>
+  
+  <script type="module">
+    import cEquipo from "./dist/Controllers/Cl_cEquipo.js";
+    new cEquipo();
+  </script>
+  
+  <div id="body">
+
+    <section id="partido" hidden>
+      <div>
+        <h5>Procesar Partido</h5>
+      </div>
+      <div>
+        <label>Resultado (1 = Ganar, 0 = Perder):
+          <input type="number" id="partido_inResultado" placeholder="Ej: 1" min="0" max="1">
+        </label>
+      </div>
+      <div>
+        <button id="partido_btCancelar">Cancelar</button>
+        <button id="partido_btAceptar">Aceptar</button>
+      </div>
+
+
+    </section>
+    
+    <hr>
+    
+    <div style="margin-bottom: 20px;">
+      <button id="body_btProcesar1Partido">Procesar 1 Partido</button>
+    </div>
+
+    <div>
+      <span id="body_lblPorcentajeGanados">Ingresa resultados para ver el porcentaje.</span>
+    </div>
+
+    <div>
+      Partidos Ganados: <span id="body_lblGanados">0</span>
+    </div>
+
+    <div>
+      Partidos Perdidos: <span id="body_lblPerdidos">0</span>
+    </div>
+
+  </div>
+</body>
+
+</html>
